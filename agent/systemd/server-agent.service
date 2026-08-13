@@ -1,0 +1,13 @@
+[Unit]
+Description=Server Agent
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/server-agent
+ExecStart=/usr/bin/python3 /opt/server-agent/agent.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
